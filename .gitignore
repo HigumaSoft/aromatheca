@@ -6,9 +6,6 @@
 docker-compose.override.yml
 volumes/
 
-# AI draft workspace (local only, see docs/ai/pipeline.md)
-drafts/
-
 # Tool-local config dirs (Codex refuses writes into .codex/ — it is not a workspace)
 .codex/
 .claude/settings.local.json
@@ -24,3 +21,6 @@ Thumbs.db
 
 # Logs
 *.log
+hive/
+nectar/
+.claude-plugin/

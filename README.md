@@ -15,12 +15,13 @@ Aromatheca is an open, tech-friendly fragrance data platform: a structured datab
 
 ```
 aromatheca/
-  docs/                 # Submodule -> aromatheca-docs (private): specs, ADRs, plans, decisions, AI rules
+  docs/                 # Submodule -> aromatheca-docs (private): specs, plans, decisions, conventions
   pages/                # GitHub Pages: project site + API reference (Scalar)
   docker-compose.yml    # Local data services only: PostgreSQL + MinIO
   .env.example          # Environment template for the data services
-  AGENTS.md, CLAUDE.md  # Pointers to the rules in docs/ for AI agents
+  AGENTS.md, CLAUDE.md  # Load hive's rules for AI agents
   .github/workflows/    # publish-docs.yml — deploys pages/ + public API spec
+  hive/, nectar/        # Local only, gitignored: the hive clone and the drafts workspace
 ```
 
 ## Local data services
@@ -52,4 +53,10 @@ git commit -m "chore: bump docs to $(git -C docs rev-parse --short HEAD)"
 
 ## How we work
 
-Every document and feature goes through a plan → critique → revise → tickets → execute → review → merge+document loop run by AI agents with the owner approving at each gate. The rules, roles, templates and prompts are in the private docs repo (`docs/AGENTS.md`, `docs/ai/pipeline.md`). Drafts live in a local, gitignored `drafts/` workspace and never reach GitHub.
+Aromatheca is run by [hive](https://github.com/HigumaSoft/hive), Higuma Soft's office of AI agents, with the owner deciding. The project's own decisions and conventions are in the private docs repo. Drafts live in the local, gitignored `nectar/` workspace and never reach GitHub.
+
+<!-- hive:start -->
+## Start here
+
+To work on this project, read this repo, then `hive/README.md`. People start from the project's page in the org Confluence space.
+<!-- hive:end -->
