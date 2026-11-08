@@ -1,5 +1,11 @@
-# Aromatheca — agent entry point
+<!-- hive:start -->
+## hive
 
-All rules live in the private docs submodule: read **`docs/AGENTS.md`** before doing anything, then `docs/ai/pipeline.md`.
+This project is run by hive. Before any work, read and follow `hive/instinct/conduct.md` and `hive/instinct/ai-usage.md`. When the owner says "ready", run `/hive:ready`.
 
-If `docs/` is empty, run `git submodule update --init docs` (requires access to the private repo). This public repo holds only the landing page, the API reference on GitHub Pages, and a data-services `docker-compose.yml`. Do not put product or planning content here.
+- About hive: `hive/README.md`
+- The team: `hive/colony/`
+- How work flows: `hive/dance/`
+- Where this project's things are, and who works on it: `docs/hive-profile.yaml`
+- Working drafts: `nectar/`, never committed
+<!-- hive:end -->
